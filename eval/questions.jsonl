@@ -1,0 +1,30 @@
+{"id":"cpu-1","category":"cpu","question":"How many CPU cores do I have?"}
+{"id":"cpu-2","category":"cpu","question":"What CPU model is installed?"}
+{"id":"cpu-3","category":"cpu","question":"How many threads does my processor have?"}
+{"id":"cpu-4","category":"cpu","question":"What is my CPU architecture?"}
+{"id":"cpu-5","category":"cpu","question":"What is my CPU max frequency?"}
+{"id":"cpu-6","category":"cpu","question":"How fast is my CPU?"}
+{"id":"memory-1","category":"memory","question":"How much RAM do I have?"}
+{"id":"memory-2","category":"memory","question":"How much memory is used?"}
+{"id":"memory-3","category":"memory","question":"Can I add more RAM?"}
+{"id":"memory-4","category":"memory","question":"How many memory slots are populated?"}
+{"id":"memory-5","category":"memory","question":"What is the board maximum RAM?"}
+{"id":"memory-6","category":"memory","question":"What RAM modules are installed?"}
+{"id":"storage-1","category":"storage","question":"What drives are installed?"}
+{"id":"storage-2","category":"storage","question":"Is my SSD NVMe?"}
+{"id":"storage-3","category":"storage","question":"How large is my disk?"}
+{"id":"storage-4","category":"storage","question":"What is mounted on my drives?"}
+{"id":"storage-5","category":"storage","question":"Which storage devices are solid state?"}
+{"id":"storage-6","category":"storage","question":"What is my NVMe model?"}
+{"id":"gpu-1","category":"gpu","question":"What GPU do I have?"}
+{"id":"gpu-2","category":"gpu","question":"Is my GPU AMD or NVIDIA?"}
+{"id":"gpu-3","category":"gpu","question":"What is my graphics vendor?"}
+{"id":"gpu-4","category":"gpu","question":"Can you identify my video card?"}
+{"id":"battery-1","category":"battery","question":"What is my battery capacity?"}
+{"id":"os-1","category":"os","question":"What Linux distribution am I running?"}
+{"id":"os-2","category":"os","question":"What kernel is installed?"}
+{"id":"followup-1","category":"followup","question":"And what about the GPU?"}
+{"id":"followup-2","category":"followup","question":"What about storage too?"}
+{"id":"root-1","category":"root-gated","question":"How many RAM slots are free?"}
+{"id":"root-2","category":"root-gated","question":"What is the exact installed RAM speed?"}
+{"id":"unknown-1","category":"unanswerable","question":"What is the color of my CPU?"}

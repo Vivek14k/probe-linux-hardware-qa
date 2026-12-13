@@ -1,0 +1,8 @@
+Architecture:                         x86_64
+CPU(s):                               8
+Model name:                           Test CPU 8 Core
+Thread(s) per core:                   2
+Core(s) per socket:                   4
+Socket(s):                            1
+CPU MHz:                              2400.000
+CPU max MHz:                          4200.000
